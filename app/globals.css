@@ -1,3 +1,10 @@
+/* Tailwind v4 for Kokonut UI components. Theme + utilities only (no preflight reset), and utilities are
+   generated only for components/kokonutui, so ViralCut's own styles below are untouched. */
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" source(none);
+@source "../components/kokonutui";
+@custom-variant dark (&:where(.dark, .dark *));
+
 /* ViralCut: night-sky studio. Serif display for headlines, clean sans for UI, electric blue actions. */
 :root {
   --night: #060914;
